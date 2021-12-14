@@ -2,7 +2,7 @@
 My findings and knowledge on the **vgui language**  
 
 # Format  
-* KeyValues  
+## KeyValues  
   Vgui most basic format is a set of values seperated by a whitespace.  
   * `KeyValue KeyValue`  
   
@@ -13,7 +13,7 @@ My findings and knowledge on the **vgui language**
   
   Vgui can also be separated by an equal sign `=`  
   * `KeyValue = KeyValue`
-* Sub-Keyvalues  
+## Sub-Keyvalues  
   When a Keyvalue has an open curly bracket `{` it becomes a parent keyvalue  
   > A KeyValue is defined recursively as a named key either with a value or children. All keys have names set to them and a search can be performed by the names. If a KeyValue is a parent key, it contains other KeyValues.  
   * Parent Keyvalues require an open and closed curly brackey `{ }`  
@@ -33,7 +33,7 @@ My findings and knowledge on the **vgui language**
     }
     ```  
 
-* Resource Files  
+# Resource Files  
   Resource files follow a structured format of `file` `control` `colors` `styles` and `layout`  
   * `file` - the first line of the file, it usually has the relative path to the current file  
   * `control` - decides what is rendered on an element  
