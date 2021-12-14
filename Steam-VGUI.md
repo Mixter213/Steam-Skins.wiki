@@ -34,14 +34,31 @@ My findings and knowledge on the **vgui language**
     ```  
 
 * Resource Files  
-  Resource files follow a structured format of `file` `control` `styles` and `layout`  
+  Resource files follow a structured format of `file` `control` `colors` `styles` and `layout`  
   * `file` - the first line of the file, it usually has the relative path to the current file  
   * `control` - decides what is rendered on an element  
     * **I do not believe this section does anything in steam skins. **This could be because the control is already set in the main steam files.  
+  * `colors` - variables for later use in the file.
+    * can use variables declared from the `steam.styles` file
   * `styles` - decides how each element and sub elements look like  
   * `layout` - controls the size, position, and direction of elements and sub elements.  
       ```
       resource/layout/steamrootdialog.layout  {
+        control {
+          
+        }
+
+        colors {
+          
+        }
+
+        styles {
+          
+        }
+
+        layout {
+          
+        }
 
       }
       ```  
