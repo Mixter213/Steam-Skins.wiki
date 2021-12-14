@@ -1,1 +1,1 @@
-Welcome to the Steam-Skins wiki!
+A place for me to categorize my findings of steam skins and steam's vgui
