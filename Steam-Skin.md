@@ -29,5 +29,39 @@
 
      * Fonts - Useless 
 
-     * Appearances - Might be useless, haven't figured out where these go to
+     * Appearances - Might be useless, haven't figured out where these go to 
+
+
+## Styles 
+
+  * These are where global variables are placed 
+
+  * can be found at SkinName\resource\styles\ 
+
+  * Default files are. . 
+
+    * gameoverlay.styles 
+
+      * I haven't messed with this yet, so to be continued. 
+
+
+    * steam.styles - Main file where all global files are stored 
+
+      * colors - despite its name, its not used just for colors 
+
+        * colors section stores variables that can be used in other files or later in the same file 
+
+      * styles - section where you can set a name and style following the [Styles Syntax and Format](https://github.com/Mixter213/Steam-Skins/wiki/Steam-VGUI#styles) 
+
+        * the styles section will be used in all files and specific styles will target specific elements 
+
+
+  * Extra Information 
+
+    * You can use The Include line to link another file to this one 
+
+      * I use this to separate steam.styles into colors.styles and variables.styles for organization 
+
+      * Do not know if the included file needs to be within the same folder or just the resource folder 
+ 
 
