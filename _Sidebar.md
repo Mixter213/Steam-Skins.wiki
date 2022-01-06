@@ -1,4 +1,11 @@
 # Content  
 + [Main Overview](https://github.com/Mixter213/Steam-Skins/wiki)
   + [Steam Vgui Language](https://github.com/Mixter213/Steam-Skins/wiki/Steam-VGUI)
-  + [Steam Skins](https://github.com/Mixter213/Steam-Skins/wiki/Steam-Skin)
+    + [Formatting]()
+    + [Styling]()
+    + [File Specific Information]()
+      + [Control]()
+      + [Colors]()
+      + [Styles]()
+      + [Layout]()
++ [Steam Skins](https://github.com/Mixter213/Steam-Skins/wiki/Steam-Skin)
