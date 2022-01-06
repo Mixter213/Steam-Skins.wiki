@@ -1,7 +1,9 @@
 # Content  
 1. [Main Overview](https://github.com/Mixter213/Steam-Skins/wiki)  
+
 <details>  
   <summary>Blah</summary>  
+
   1. [Steam Vgui Language](https://github.com/Mixter213/Steam-Skins/wiki/Steam-VGUI)  
     * [Formatting]()  
       * [Keyvalues]()  
