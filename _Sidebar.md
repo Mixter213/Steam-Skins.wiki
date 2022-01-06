@@ -15,4 +15,17 @@
       + [Colors]()
       + [Styles]()
       + [Layout]()
-+ [Steam Skins](https://github.com/Mixter213/Steam-Skins/wiki/Steam-Skin)
+  + [Steam Skins](https://github.com/Mixter213/Steam-Skins/wiki/Steam-Skin)
+    + [Main Items]()
+      + [Steam Scheme]()
+      + [Styling Files]()
+        + [Colors]()
+        + [Variables]()
+        + [Styles]()
+    + [File Specific Items]()
+      + [Steam Root Dialog]()
+        + [Colors]()
+        + [Styles]()
+        + [Layout]()
+
+
