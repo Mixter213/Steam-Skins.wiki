@@ -1,29 +1,29 @@
-# Content  
-  * [Main Overview](https://github.com/Mixter213/Steam-Skins/wiki)  
-  * [Steam Vgui Language](https://github.com/Mixter213/Steam-Skins/wiki/Steam-VGUI)  
-    * [Formatting]()  
-      * [Keyvalues]()  
-      * [Sub Keyvalues]()  
-      * [Color Format]()  
-      * [File Format]()
-    * [Styling]()  
-      * [Old Format]()  
-      * [New Format]()  
-      * [Values]() 
-    * [File Specific Information]()  
-      * [Control]()  
-      * [Colors]()  
-      * [Styles]()  
-      * [Layout]()  
-  * [Steam Skins](https://github.com/Mixter213/Steam-Skins/wiki/Steam-Skin)  
-    * [Main Items]()  
-      * [Steam Scheme]()  
-      * [Styling Files]()  
-        * [Colors]()  
-        * [Variables]()  
-        * [Styles]()  
-    * [File Specific Items]()  
-      * [Steam Root Dialog]()  
-        * [Colors]()  
-        * [Styles]()  
-        * [Layout]()  
+# Content
+- Main Overview
+ - Steam Vgui Language
+   1. Formatting
+      - Keyvalues
+      - Sub Keyvalues
+      - Color Format
+      - File Format
+   2. Styling
+      - Old Format
+      - New Format
+      - Values
+   3. File Specific Information
+      - Control
+      - Colors
+      - Styles
+      - Layout 
+ - Steam Skins
+   - Main Items
+     1. Steam Scheme
+     2. Styling Files
+        - Colors
+        - Variables
+        - Styles
+   - File Specific Items
+     1. Steam Root Dialog
+        - Colors
+        - Styles
+        - Layout
