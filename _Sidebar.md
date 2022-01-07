@@ -1,5 +1,5 @@
 # Content
-1. Main Overview
+1. # Main Overview
    1. Steam Vgui Language
       1. Formatting
          1. Keyvalues
@@ -23,7 +23,7 @@
             2. Variables
             3. Styles
       2. File Specific Items
-         1.  Steam Root Dialog
-             1.  Colors
-             2.  Styles
-             3.  Layout
+         1. Steam Root Dialog
+             1. Colors
+             2. Styles
+             3. Layout
