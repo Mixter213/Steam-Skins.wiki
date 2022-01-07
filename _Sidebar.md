@@ -1,29 +1,29 @@
 # Content
-- Main Overview
- - Steam Vgui Language
-   1. Formatting
-      - Keyvalues
-      - Sub Keyvalues
-      - Color Format
-      - File Format
-   2. Styling
-      - Old Format
-      - New Format
-      - Values
-   3. File Specific Information
-      - Control
-      - Colors
-      - Styles
-      - Layout 
- - Steam Skins
-   - Main Items
-     1. Steam Scheme
-     2. Styling Files
-        - Colors
-        - Variables
-        - Styles
-   - File Specific Items
-     1. Steam Root Dialog
-        - Colors
-        - Styles
-        - Layout
+1. Main Overview
+   1. Steam Vgui Language
+      1. Formatting
+         1. Keyvalues
+         2. Sub Keyvalues
+         3. Color Format
+         4. File Format
+      2. Styling
+         1. Old Format
+         2. New Format
+         3. Values
+      3. File Specific Information
+         1. Control
+         2. Colors
+         3. Styles
+         4. Layout 
+   2. Steam Skins
+      1. Main Items
+         1. Steam Scheme
+         2. Styling Files
+            1. Colors
+            2. Variables
+            3. Styles
+      2. File Specific Items
+         1.  Steam Root Dialog
+             1.  Colors
+             2.  Styles
+             3.  Layout
