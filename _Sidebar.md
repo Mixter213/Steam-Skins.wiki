@@ -1,4 +1,8 @@
 # [Main Overview]()
+
+  <details>
+    <summary> Steam Vgui Language </summary>
+
    1. [Steam Vgui Language]()
       1. [Formatting]()
          1. [Keyvalues]()
@@ -14,6 +18,11 @@
          2. [Colors]()
          3. [Styles]()
          4. [Layout]() 
+
+  </details>
+  <details>
+    <summary> Steam Skins </summary>
+
    2. [Steam Skins]()
       1. [Main Items]()
          1. [Steam Scheme]()
@@ -26,3 +35,4 @@
              1. [Colors]()
              2. [Styles]()
              3. [Layout]()
+  </details>
