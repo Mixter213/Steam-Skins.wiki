@@ -8,7 +8,7 @@ This wiki page is to show my findings of steam skins and what is useful vs whats
         2. [Styling]()
         3. [File Specific Format]()
 2. Steam Skins
-    1. Main Items - Items that apply to most if not all windows on steam
+    1. [Main Items]() - Items that apply to most if not all windows on steam
         1. [Steam Scheme]() - Old Format, but parts are still used
         2. [Stylings Files]() - Overview on Steams steam.styles file
             1.  [Colors]()
