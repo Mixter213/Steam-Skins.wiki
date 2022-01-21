@@ -31,8 +31,15 @@
             2. [Variables]()
             3. [Styles]()
       2. [File Specific Items]()
+
+         <details>
+           <summary> Steam Root Dialog </summary>
+
          1. [Steam Root Dialog]()
              1. [Colors]()
              2. [Styles]()
              3. [Layout]()
+
+         <details>
+
   </details>
