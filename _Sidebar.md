@@ -83,4 +83,24 @@
 
          </details>
 
+         <details>
+           <summary> Account Button </summary>
+
+         1. [Steam Root Dialog]()
+             1. [Colors]()
+             2. [Styles]()
+             3. [Layout]()
+
+         </details>
+
+         <details>
+           <summary> Account Button - Dropdown Menu </summary>
+
+         1. [Steam Root Dialog]()
+             1. [Colors]()
+             2. [Styles]()
+             3. [Layout]()
+
+         </details>
+
   </details>
