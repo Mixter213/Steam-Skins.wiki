@@ -31,6 +31,9 @@
             1. [Colors]()
             2. [Variables]()
             3. [Styles]()
+         3. [Menu Items]()
+            1. [Steam Menu]()
+            2. [Friends Menu]()
       2. [File Specific Items]()
 
          <details>
