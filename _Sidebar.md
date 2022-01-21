@@ -20,6 +20,7 @@
          4. [Layout]() 
 
   </details>
+
   <details>
     <summary> Steam Skins </summary>
 
@@ -34,6 +35,46 @@
 
          <details>
            <summary> Steam Root Dialog </summary>
+
+         1. [Steam Root Dialog]()
+             1. [Colors]()
+             2. [Styles]()
+             3. [Layout]()
+
+         </details>
+
+         <details>
+           <summary> UI Navigator Panel </summary>
+
+         1. [Steam Root Dialog]()
+             1. [Colors]()
+             2. [Styles]()
+             3. [Layout]()
+
+         </details>
+
+         <details>
+           <summary> UI Status Panel </summary>
+
+         1. [Steam Root Dialog]()
+             1. [Colors]()
+             2. [Styles]()
+             3. [Layout]()
+
+         </details>
+
+         <details>
+           <summary> Layout Debug Dialog </summary>
+
+         1. [Steam Root Dialog]()
+             1. [Colors]()
+             2. [Styles]()
+             3. [Layout]()
+
+         </details>
+
+         <details>
+           <summary> Layout Debug Dialog Details </summary>
 
          1. [Steam Root Dialog]()
              1. [Colors]()
