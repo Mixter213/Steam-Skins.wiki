@@ -40,6 +40,6 @@
              2. [Styles]()
              3. [Layout]()
 
-         <details>
+         </details>
 
   </details>
