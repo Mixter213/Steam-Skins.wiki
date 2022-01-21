@@ -94,7 +94,7 @@
          </details>
 
          <details>
-           <summary> Account Button - Dropdown Menu </summary>
+           <summary> Account Button Dropdown Menu </summary>
 
          1. [Steam Root Dialog]()
              1. [Colors]()
