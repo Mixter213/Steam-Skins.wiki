@@ -3,7 +3,7 @@
   <details>
     <summary> Steam Vgui Language </summary>
 
-   1. [Steam Vgui Language]()
+   1. [Steam Vgui Language](https://github.com/Mixter213/Steam-Skins/wiki/Steam-VGUI)
       1. [Formatting]()
          1. [Keyvalues]()
          2. [Sub Keyvalues]()
