@@ -89,15 +89,14 @@ My findings and knowledge on the **vgui language**
   The styles section contains everything visual with an element.  
   * [link to Styles values](https://developer.valvesoftware.com/wiki/VGUI_Editing)  
   * Render & Render_BG determines how an item will be colored / rendered.
+    * [Old Format](https://developer.valvesoftware.com/wiki/Steamscheme.res_file_structure#Draw_Procedures)  
+    * [New Format](https://developer.valvesoftware.com/wiki/VGUI_Editing#Render_commands)  
   ```
     render {
       0 = "fill( x0, y0, x1, y1 )"
     }
-  ```
-    * Render is a 
-    * [Old Format](https://developer.valvesoftware.com/wiki/Steamscheme.res_file_structure#Draw_Procedures)  
-    * [New Format] Draw Format](https://developer.valvesoftware.com/wiki/VGUI_Editing#Render_commands)  
-    ```
+  ```  
+    ```  
       styles {
         "Keyvalue" {
           bgcolor = "Black"
