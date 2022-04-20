@@ -79,12 +79,12 @@ My findings and knowledge on the **vgui language**
   * [Basic variable values](https://developer.valvesoftware.com/wiki/Steamscheme.res_file_structure)
   * [Basic Colors Overview](https://developer.valvesoftware.com/wiki/VGUI_Editing#Colors)
     * Note all of them might not be used in a skin
-  * This follows the same keyvalue format as above
-    ```
-      Black = "0 0 0 255"
-      ScrollBar.Wide = "19"
-    ```
-
+  * This follows the same keyvalue format as above  
+    ```  
+      Black = "0 0 0 255"  
+      ScrollBar.Wide = "19"  
+    ```  
+  
 ## Styles  
   The styles section contains everything visual with an element.  
   * [link to Styles values](https://developer.valvesoftware.com/wiki/VGUI_Editing)  
