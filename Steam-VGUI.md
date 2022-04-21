@@ -106,6 +106,8 @@ resource/layout/steamrootdialog.layout {
   * Render & Render_BG determines how an item will be colored / rendered.  
     * [Old Format](https://developer.valvesoftware.com/wiki/Steamscheme.res_file_structure#Draw_Procedures)  
     * [New Format](https://developer.valvesoftware.com/wiki/VGUI_Editing#Render_commands)  
+    * render - the image / color is rendered in front of the container.  
+    * render_bg - the image / color is rendered behind the container.  
 ```  
   render {  
     0 = "fill( x0, y0, x1, y1)"  
