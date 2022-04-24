@@ -4,7 +4,7 @@ This wiki page is to show my findings of steam skins and what is useful vs whats
 ## Content  
 1. [Steam Vgui Language](https://github.com/Mixter213/Steam-Skins/wiki/Steam-VGUI)  
     * Information about Steam VGUI Language  
-2. [Steam Skins](https://github.com/Mixter213/Steam-Skins/wiki/Steam-Skin)  
+2. [Steam Skins](https://github.com/Mixter213/Steam-Skins/wiki/Steam-Skin-Format)  
     * Information about Steam Skin Format 
 3. [Steam Skin Files](https://github.com/Mixter213/Steam-Skins/wiki/Steam-Skin-Files)  
     * Information about specific Steam Skin Files
