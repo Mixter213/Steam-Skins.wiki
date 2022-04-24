@@ -4,7 +4,7 @@
 
 # Files  
   * Main  
-    * [steam.styles](https://github.com/Mixter213/Steam-Skins/wiki/z.Steam.Styles)  
+    * [steam.styles](https://github.com/Mixter213/Steam-Skins/wiki/z.Steam-Styles)  
       * Style file that applies to all files / elements.  
     * [steamrootdialog.layout]()  
       * Layout file that controls elements related to the main steam window.  
