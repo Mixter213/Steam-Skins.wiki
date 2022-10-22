@@ -116,7 +116,37 @@ resource/layout/steamrootdialog.layout {
   render_bg {  
     0 = "fill( x0, y0, x1, y1)"  
   }  
+
+  Property {  
+    integer = style( start_left, start_top, end_right, end_bottom, Color/Image)  
+  }  
 ```  
+  * Integer - This number is mostly ignored, but is needed to work.  
+    * Can be any integer in any order.  
+    * Steam will read top to bottom.  
+  * You can add and subtract **From** each position like so `start_left - 10` or `end_bottom + 10`
+  * Positioning
+    * x0 = Marks the **Left** of the container  
+    * x1 = Marks the **Right** of the container  
+    * y0 = Marks the **Top** of the container  
+    * y1 = Marks the **Bottom** of the container  
+  * Style  
+    * fill
+      * Fills an area with a single color. Takes an extra color parameter, which needs to defined earlier in the "Colors" section of the styles file.
+    * image
+      * Draws an image at the area, with no scaling. Takes the file name of the image as it's last parameter.
+    * image_tiled
+      * Draws the image as often as possible in the specified area. Useful for variable areas.
+    * image_scale
+      * Draws an image at the area, scaling it to fit the specified area. Takes the file name of the image as it's last parameter.
+    * image_proportional
+      * Draws an image at the area, scaling proportionally to fit the specified area. Takes the file name of the image as it's last parameter.
+    * gradient
+      * Fills an area with color gradient, top to bottom. Takes two colors, the color to draw at the top and the color to draw at the bottom.
+    * gradient_horizontal
+      * Draws a horizontal gradient.
+    * dashedrect
+      * Draws a dashed rectangle with the specified color.
 
 ## Layout  
   The Layout section contains the position, size, and alignment of the elements.  
