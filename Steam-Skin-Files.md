@@ -6,7 +6,7 @@
   * Main  
     * [steam.styles](https://github.com/Mixter213/Steam-Skins/wiki/z.Steam-Styles)  
       * Style file that applies to all files / elements.  
-    * [steamrootdialog.layout]()  
+    * [steamrootdialog.layout](https://github.com/Mixter213/Steam-Skins/wiki/z.Steam-Root-Dialog)  
       * Layout file that controls elements related to the main steam window.  
     * [uinavigatorpanel.layout]()  
       * Layout file that controls elements related to the content portion of the steam window.  
